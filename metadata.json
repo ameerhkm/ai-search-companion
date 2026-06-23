@@ -1,0 +1,6 @@
+{
+  "name": "AI Search Companion",
+  "description": "A Google-powered search portal that provides real-time AI summarization, direct search indexing, and deep dive suggestions for topic exploration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
